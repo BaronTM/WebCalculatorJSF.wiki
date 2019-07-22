@@ -20,6 +20,7 @@ WebCalculatorJSF jest aplikacją kalkulatora wykonaną w technologii JSF. Aplika
 ## Uruchomienie
 Aplikację należy uruchomić przy wykorzystaniu lokalnego serwera GlassFish. Następnie w przeglądarce należy wpisać adres 
 http://localhost:8080/WebCalculatorJSF/index.jsf
+
 Aplikacja posiada opcję zmiany efektów wizualnych. Chcąc dokonać zmian należy wcisnąć przycisk _SETTINGS _i wprowadzić zmiany, a następnie zatwierdzić je przyciskiem _SAVE_.
 
 ***
